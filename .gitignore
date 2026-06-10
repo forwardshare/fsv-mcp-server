@@ -14,3 +14,4 @@ build/
 # Secrets / local data
 credentials.json
 data/*.parquet
+.mcp_server.json
