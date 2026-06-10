@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+      "fsv-context": {
+        "command": "/Users/bhavanipriya/Documents/FSV-docs/fsv-mcp-server/.venv/bin/python",
+        "args": ["-m", "app.mcp_servers.fsv_docs.server"],
+        "cwd": "/Users/bhavanipriya/Documents/FSV-docs/fsv-mcp-server",
+        "env": {
+        "OPENAI_API_KEY": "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"
+      }
+      }
+    }
+  }
