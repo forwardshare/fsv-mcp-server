@@ -1,0 +1,9 @@
+{
+    "mcpServers": {
+      "fsv-context": {
+        "command": "/Users/bhavanipriya/Documents/FSV-docs/fsv-mcp-server/.venv/bin/python",
+        "args": ["-m", "app.mcp_servers.fsv_docs.server"],
+        "cwd": "/Users/bhavanipriya/Documents/FSV-docs/fsv-mcp-server"
+      }
+    }
+  }
